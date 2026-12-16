@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+
+<rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/><rect x="130" y="100" width="240" height="440" rx="34" fill="#3a3330"/><rect x="148" y="130" width="204" height="380" rx="14" fill="#e9b9ad"/><rect x="214.0" y="112" width="72" height="8" rx="4" fill="#3a3330"/><rect x="830" y="100" width="240" height="440" rx="34" fill="#0d7680"/><rect x="848" y="130" width="204" height="380" rx="14" fill="#fff6f2"/><rect x="914.0" y="112" width="72" height="8" rx="4" fill="#3a3330"/>
+<g fill="#fff6f2" stroke="#1a1817" stroke-width="5"><rect x="190" y="180" width="120" height="90" rx="10"/><rect x="190" y="300" width="120" height="90" rx="10"/></g>
+<path d="M200 260l36-40 26 26 20-18 30 32z" fill="#0d7680"/>
+<circle cx="250" cy="330" r="16" fill="#990f3d"/><path d="M222 372a28 22 0 0 1 56 0z" fill="#990f3d"/>
+<g fill="#fff6f2" stroke="#1a1817" stroke-width="5"><rect x="890" y="180" width="120" height="90" rx="10"/><rect x="890" y="300" width="120" height="90" rx="10"/><rect x="890" y="420" width="120" height="60" rx="10"/></g>
+<path d="M900 260l36-40 26 26 20-18 30 32z" fill="#0d7680"/>
+<circle cx="950" cy="330" r="16" fill="#990f3d"/><path d="M922 372a28 22 0 0 1 56 0z" fill="#990f3d"/>
+<path d="M910 440h60l-12 14h-48z" fill="#ff8a65"/><rect x="910" y="446" width="80" height="20" rx="10" fill="#ff8a65"/>
+<path d="M410 300h330" stroke="#1a1817" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 30"/>
+<path d="M720 266l44 34-44 34" fill="none" stroke="#1a1817" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#1a1817" stroke-width="5"><rect x="470" y="170" width="70" height="56" rx="8" fill="#fff6f2"/><rect x="590" y="370" width="70" height="56" rx="8" fill="#fff6f2"/><path d="M500 390h70a14 14 0 0 1 14 14v30a14 14 0 0 1-14 14h-46l-24 18v-18a14 14 0 0 1-14-14v-30a14 14 0 0 1 14-14z" fill="#ff8a65" transform="translate(-60 -10)"/></g>
+<path d="M478 218l20-22 14 14 10-10 16 18z" fill="#0d7680"/><circle cx="625" cy="392" r="10" fill="#990f3d"/><path d="M607 418a18 14 0 0 1 36 0z" fill="#990f3d"/>
+
+</svg>

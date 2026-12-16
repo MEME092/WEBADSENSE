@@ -267,7 +267,8 @@ def pagina_inicio(articulos):
 </section>
 <section class="ancho seccion">
   <h2 class="titulo-seccion">Guías recientes</h2>
-  <div class="rejilla">{''.join(tarjeta(a, pre) for a in articulos)}</div>
+  <div class="rejilla">{''.join(tarjeta(a, pre) for a in articulos[:12])}</div>
+  {f'<p class="ver-todas"><a class="boton secundario" href="mapa-del-sitio.html">Ver las {len(articulos)} guías</a></p>' if len(articulos) > 12 else ''}
 </section>
 <section class="banda">
   <div class="ancho seccion">
@@ -357,6 +358,10 @@ def pagina_categoria(clave, articulos):
 </div></section>
 <section class="ancho seccion"><div class="rejilla">{''.join(tarjeta(a, pre) for a in lista)}</div></section>
 """
+    intro = RAIZ / "contenido" / "categorias" / f"{clave}.html"
+    if intro.exists():
+        cuerpo += f'<section class="ancho estrecho seccion texto sobre-tema">{reemplazar_vars(intro.read_text(encoding="utf-8"))}</section>\n'
+
     escribir(f"categoria/{clave}.html",
              cabeza(nombre, desc, f"categoria/{clave}.html", pre) + cuerpo + pie(pre))
 

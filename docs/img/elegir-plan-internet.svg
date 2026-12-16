@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="110" cy="80" r="150" fill="#ffd2c4"/><circle cx="1100" cy="560" r="150" fill="#ffd2c4"/>
+<rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/>
+<path d="M120 300L310 160l190 140z" fill="#990f3d"/>
+<rect x="150" y="290" width="320" height="276" fill="#fff6f2" stroke="#1a1817" stroke-width="9"/>
+<rect x="250" y="440" width="70" height="126" fill="#0d7680"/>
+<rect x="350" y="350" width="80" height="70" fill="#7fc3c8" stroke="#1a1817" stroke-width="6"/>
+<rect x="170" y="350" width="60" height="60" fill="#7fc3c8" stroke="#1a1817" stroke-width="6"/>
+<path d="M470 520c120 0 120-90 240-90" fill="none" stroke="#ff8a65" stroke-width="14" stroke-linecap="round"/>
+<path d="M470 540c130 0 130-90 260-90" fill="none" stroke="#0d7680" stroke-width="8" stroke-linecap="round"/>
+<rect x="700" y="410" width="170" height="60" rx="16" fill="#1a1817"/>
+<path d="M730 410v-60M840 410v-60" stroke="#1a1817" stroke-width="10" stroke-linecap="round"/>
+<circle cx="740" cy="440" r="8" fill="#7fc3c8"/><circle cx="770" cy="440" r="8" fill="#7fc3c8"/><circle cx="800" cy="440" r="8" fill="#ff8a65"/>
+<path d="M800 260a160 160 0 0 1 320 0" fill="none" stroke="#fff6f2" stroke-width="36"/>
+<path d="M800 260a160 160 0 0 1 270-116" fill="none" stroke="#0d7680" stroke-width="36"/>
+<path d="M960 260l90-90" stroke="#1a1817" stroke-width="14" stroke-linecap="round"/>
+<circle cx="960" cy="260" r="24" fill="#1a1817"/>
+<text x="960" y="330" text-anchor="middle" font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="40" fill="#1a1817">300 Mbps</text>
+
+</svg>

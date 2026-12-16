@@ -86,7 +86,7 @@ No necesitas añadir código extra: funciona con el mismo código de AdSense. La
 
 | Requisito | Estado en este sitio |
 |---|---|
-| Contenido original y útil | ✅ 12 guías originales de ~1.000–1.250 palabras cada una (≈12.700 palabras) |
+| Contenido original y útil | ✅ 25 guías originales de ~900–1.250 palabras cada una (≈23.600 palabras), 5 de ellas específicas para Colombia |
 | Política de privacidad con mención a cookies de Google, proveedores externos y opción de inhabilitar (adssettings.google.com, aboutads.info) | ✅ `politica-de-privacidad.html` |
 | Páginas de confianza: Sobre nosotros, Contacto | ✅ Con política editorial y correo visible |
 | Términos, Política de cookies y Aviso legal | ✅ |
@@ -134,7 +134,7 @@ Para un artículo nuevo:
 
 **Usa solo imágenes propias o con licencia libre.** Sirven tus propias fotos o capturas de pantalla, o bancos gratuitos como Unsplash, Pexels o Pixabay. Copiar imágenes de Google Imágenes puede infringir derechos de autor y es motivo de rechazo en AdSense.
 
-Ideas de próximos artículos: cómo detectar apps espía en el celular, cómo configurar el control parental, cómo elegir un plan de internet, cómo pasar los datos a un celular nuevo, cómo escanear documentos con el celular, cómo usar la nube gratis, cómo cuidar la privacidad en redes sociales, cómo saber si te hackearon una cuenta...
+Ideas de próximos artículos: cómo cuidar la privacidad en redes sociales, cómo hacer trámites en línea de forma segura en Colombia, cómo reconocer noticias falsas, cómo configurar un celular para una persona mayor, cómo ahorrar datos móviles, cómo actualizar Windows sin problemas...
 
 **Consejo:** añade tu experiencia personal ("lo probé en mi Samsung y...", capturas de pantalla propias, fotos reales). Es lo que distingue el contenido valioso del genérico.
 

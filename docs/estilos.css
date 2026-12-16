@@ -112,3 +112,6 @@ h1{font-size:clamp(32px,5vw,50px);margin:.2em 0 .35em}
 @media(max-width:760px){.columnas{grid-template-columns:minmax(0,1fr)}}
 .legal{font-size:14px;color:#b7aaa3;border-top:1px solid #3a3330;padding-top:18px;margin-top:32px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.ver-todas{text-align:center;margin-top:28px}
+.sobre-tema{padding-top:0}
+.sobre-tema h2{margin-top:0}

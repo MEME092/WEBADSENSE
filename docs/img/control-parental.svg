@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="1090" cy="90" r="160" fill="#ffd2c4"/><circle cx="100" cy="560" r="140" fill="#ffd2c4"/>
+<rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/>
+<rect x="340" y="80" width="460" height="400" rx="30" fill="#1a1817"/>
+<rect x="364" y="104" width="412" height="352" rx="12" fill="#0d7680"/>
+<path d="M570 150l80 30v72c0 62-44 100-80 116-36-16-80-54-80-116v-72z" fill="#fff6f2"/>
+<path d="M538 262l24 24 44-48" stroke="#0d7680" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="420" y="400" width="300" height="16" rx="8" fill="#7fc3c8"/><rect x="420" y="400" width="190" height="16" rx="8" fill="#ff8a65"/>
+<circle cx="900" cy="170" r="70" fill="#fff6f2" stroke="#1a1817" stroke-width="10"/><path d="M900 170v-40M900 170l28 18" stroke="#1a1817" stroke-width="10" stroke-linecap="round"/>
+<circle cx="170" cy="300" r="44" fill="#990f3d"/><path d="M110 566v-130a60 60 0 0 1 120 0v130z" fill="#990f3d"/>
+<circle cx="270" cy="400" r="32" fill="#ff8a65"/><path d="M228 566v-80a42 42 0 0 1 84 0v80z" fill="#ff8a65"/>
+<circle cx="980" cy="380" r="40" fill="#0d7680"/><path d="M926 566v-110a54 54 0 0 1 108 0v110z" fill="#0d7680"/>
+
+</svg>

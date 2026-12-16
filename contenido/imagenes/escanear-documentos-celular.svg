@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="110" cy="80" r="150" fill="#ffd2c4"/><circle cx="1100" cy="560" r="150" fill="#ffd2c4"/>
+<rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/>
+<g transform="rotate(-6 420 380)"><rect x="250" y="200" width="320" height="360" rx="8" fill="#fff6f2" stroke="#1a1817" stroke-width="7"/>
+<rect x="290" y="250" width="180" height="18" rx="9" fill="#1a1817"/>
+<g fill="#e9b9ad"><rect x="290" y="300" width="240" height="12" rx="6"/><rect x="290" y="326" width="240" height="12" rx="6"/><rect x="290" y="352" width="200" height="12" rx="6"/><rect x="290" y="390" width="240" height="12" rx="6"/><rect x="290" y="416" width="160" height="12" rx="6"/></g>
+<path d="M300 500c20-30 40 10 60-10s30-20 50 0" fill="none" stroke="#0d7680" stroke-width="6" stroke-linecap="round"/></g>
+<g fill="none" stroke="#ff8a65" stroke-width="12" stroke-linecap="round"><path d="M230 230v-50h50M600 180h40v50M640 540v40h-50M280 590h-50v-40"/></g>
+<rect x="700" y="80" width="260" height="470" rx="34" fill="#1a1817"/><rect x="718" y="110" width="224" height="410" rx="14" fill="#fff6f2"/><rect x="794.0" y="92" width="72" height="8" rx="4" fill="#3a3330"/>
+<rect x="718" y="110" width="224" height="410" rx="14" fill="#3a3330"/>
+<g transform="rotate(-6 830 310)"><rect x="760" y="190" width="140" height="170" rx="4" fill="#fff6f2"/><rect x="778" y="214" width="80" height="10" rx="5" fill="#1a1817"/><g fill="#e9b9ad"><rect x="778" y="240" width="104" height="7" rx="3"/><rect x="778" y="256" width="104" height="7" rx="3"/><rect x="778" y="272" width="84" height="7" rx="3"/></g></g>
+<circle cx="830" cy="460" r="32" fill="#fff6f2" stroke="#ff8a65" stroke-width="8"/>
+<rect x="990" y="120" width="140" height="70" rx="14" fill="#990f3d"/>
+<text x="1060" y="168" text-anchor="middle" font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="38" fill="#fff6f2">PDF</text>
+
+</svg>

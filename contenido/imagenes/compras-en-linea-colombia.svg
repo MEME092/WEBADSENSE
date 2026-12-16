@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="110" cy="80" r="150" fill="#ffd2c4"/><circle cx="1100" cy="560" r="150" fill="#ffd2c4"/><rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/>
+
+<rect x="140" y="110" width="560" height="350" rx="22" fill="#1a1817"/>
+<rect x="160" y="130" width="520" height="310" rx="10" fill="#fff6f2"/>
+<rect x="160" y="130" width="520" height="44" rx="10" fill="#0d7680"/>
+<rect x="190" y="142" width="300" height="20" rx="10" fill="#7fc3c8"/>
+<path d="M270 250h40l40 120h170l30-90H330" fill="none" stroke="#1a1817" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="370" cy="400" r="16" fill="#1a1817"/><circle cx="500" cy="400" r="16" fill="#1a1817"/>
+<rect x="390" y="300" width="80" height="50" rx="8" fill="#ff8a65"/>
+<path d="M90 460h660l-30 42H120z" fill="#3a3330"/>
+<path d="M830 300l140-60 140 60v170l-140 60-140-60z" fill="#e8a27a" stroke="#1a1817" stroke-width="8" stroke-linejoin="round"/>
+<path d="M830 300l140 60 140-60M970 360v170" fill="none" stroke="#1a1817" stroke-width="8" stroke-linejoin="round"/>
+<path d="M900 270l140 60" stroke="#fff6f2" stroke-width="18"/>
+<path d="M1000 60l70 26v64c0 56-38 90-70 104-32-14-70-48-70-104v-64z" fill="#0d7680"/><path d="M975 150l20 20 36-40" stroke="#fff6f2" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
