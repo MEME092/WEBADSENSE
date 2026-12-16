@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="600" cy="320" r="250" fill="#ffd2c4"/>
+<rect x="360" y="150" width="480" height="300" rx="20" fill="#1a1817"/>
+<rect x="378" y="168" width="444" height="264" rx="8" fill="#0d7680"/>
+<path d="M300 450h600l-30 42H330z" fill="#3a3330"/>
+<path d="M565 248v-18M600 248v-18M635 248v-18M565 370v18M600 370v18M635 370v18M538 275h-18M538 310h-18M538 345h-18M662 275h18M662 310h18M662 345h18" stroke="#fff6f2" stroke-width="7" stroke-linecap="round"/>
+<rect x="538" y="248" width="124" height="122" rx="16" fill="#fff6f2"/>
+<rect x="566" y="276" width="68" height="66" rx="8" fill="#990f3d"/>
+<g fill="none" stroke="#1a1817" stroke-width="5" stroke-dasharray="3 12" stroke-linecap="round">
+<path d="M290 190h70"/><path d="M290 380h70"/><path d="M840 190h70"/><path d="M840 380h70"/>
+</g>
+<g font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="32" fill="#1a1817" text-anchor="middle">
+<rect x="130" y="160" width="160" height="60" rx="30" fill="#fff6f2" stroke="#1a1817" stroke-width="6"/><text x="210" y="201">CPU</text>
+<rect x="60" y="350" width="230" height="60" rx="30" fill="#fff6f2" stroke="#1a1817" stroke-width="6"/><text x="175" y="391">RAM 16 GB</text>
+<rect x="910" y="160" width="250" height="60" rx="30" fill="#ff8a65" stroke="#1a1817" stroke-width="6"/><text x="1035" y="201">SSD 512 GB</text>
+<rect x="910" y="350" width="250" height="60" rx="30" fill="#fff6f2" stroke="#1a1817" stroke-width="6"/><text x="1035" y="391">Pantalla FHD</text>
+</g>
+<rect x="430" y="520" width="340" height="56" rx="28" fill="#0d7680"/>
+<path d="M470 548l16 16 30-32" stroke="#fff6f2" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="540" width="190" height="16" rx="8" fill="#7fc3c8"/>
+</svg>

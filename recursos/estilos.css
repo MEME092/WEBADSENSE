@@ -53,7 +53,11 @@ h1{font-size:clamp(32px,5vw,50px);margin:.2em 0 .35em}
 .seccion{padding-block:48px}
 .titulo-seccion{font-size:clamp(26px,3.4vw,36px);margin:0 0 24px}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px}
-.tarjeta{background:var(--tarjeta);border:1px solid var(--linea);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.tarjeta{background:var(--tarjeta);border:1px solid var(--linea);border-radius:14px;padding:22px;display:flex;flex-direction:column;overflow:hidden}
+.mini{display:block;margin:-22px -22px 16px}
+.mini img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.portada-art{margin:24px 0}
+.portada-art img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px}
 .tarjeta h3{font-size:21px;margin:8px 0 10px}
 .tarjeta h3 a{color:var(--ink);text-decoration:none}
 .tarjeta h3 a:hover{color:var(--teal);text-decoration:underline}

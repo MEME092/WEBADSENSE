@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="1100" cy="560" r="160" fill="#ffd2c4"/>
+<rect x="0" y="566" width="1200" height="64" fill="#e9b9ad"/>
+<clipPath id="barra"><rect x="124" y="104" width="952" height="62" rx="31"/></clipPath>
+<rect x="120" y="100" width="960" height="70" rx="35" fill="#fff6f2" stroke="#1a1817" stroke-width="8"/>
+<g clip-path="url(#barra)">
+<rect x="124" y="104" width="380" height="62" fill="#0d7680"/>
+<rect x="504" y="104" width="230" height="62" fill="#990f3d"/>
+<rect x="734" y="104" width="170" height="62" fill="#ff8a65"/>
+<rect x="904" y="104" width="110" height="62" fill="#e9b9ad"/>
+</g>
+<text x="1080" y="230" text-anchor="end" font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="40" fill="#1a1817">Disco al 92 %</text>
+<g transform="rotate(-16 300 400)">
+<path d="M250 320h86l34 34v120H250z" fill="#fff6f2" stroke="#1a1817" stroke-width="7" stroke-linejoin="round"/>
+<path d="M274 380h70M274 406h70M274 432h46" stroke="#e9b9ad" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g transform="rotate(14 420 330)">
+<path d="M380 270h70l28 28v96H380z" fill="#fff6f2" stroke="#1a1817" stroke-width="7" stroke-linejoin="round"/>
+<path d="M398 320h56M398 342h56" stroke="#e9b9ad" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M470 420c40-60 70-60 100-40" fill="none" stroke="#1a1817" stroke-width="6" stroke-dasharray="3 14" stroke-linecap="round"/>
+<rect x="540" y="340" width="170" height="220" rx="16" fill="#0d7680"/>
+<rect x="520" y="306" width="210" height="34" rx="10" fill="#1a1817"/>
+<rect x="595" y="286" width="60" height="24" rx="8" fill="#1a1817"/>
+<path d="M585 380v140M625 380v140M665 380v140" stroke="#7fc3c8" stroke-width="10" stroke-linecap="round"/>
+<path d="M820 390h90l22 26h128v144H820z" fill="#ff8a65" stroke="#1a1817" stroke-width="7" stroke-linejoin="round"/>
+<path d="M880 488l28 28 56-58" stroke="#1a1817" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

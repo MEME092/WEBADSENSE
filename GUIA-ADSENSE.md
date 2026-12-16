@@ -97,6 +97,7 @@ No necesitas añadir código extra: funciona con el mismo código de AdSense. La
 | sitemap.xml y robots.txt (sin bloquear a Google) | ✅ |
 | ads.txt | ✅ Se genera al poner tu ID |
 | Datos estructurados (Article, BreadcrumbList), meta descripciones, canonical | ✅ |
+| Imagen destacada original en cada artículo, con texto alternativo e imagen para redes (og:image) | ✅ |
 | Contenido conforme a las políticas (sin contenido adulto, violento, engañoso, con derechos de autor ajenos, etc.) | ✅ Temática segura: tecnología práctica |
 | CMP para Europa | ⚠️ Lo activas tú en AdSense (paso 6) |
 
@@ -119,6 +120,19 @@ lectura: 7
 
    Categorías válidas: `seguridad`, `celulares`, `computadoras`, `internet`, `productividad`. Si añades `actualizado: AAAA-MM-DD`, se mostrará la fecha de revisión.
 3. Ejecuta `python3 build.py` y sube `docs/` de nuevo. El índice, las categorías, el mapa del sitio y el sitemap se actualizan solos.
+
+### Imágenes de las entradas
+
+Cada guía tiene una ilustración original en `contenido/imagenes/`. Hay dos versiones de cada una:
+- **`.svg`**: la que se muestra en el sitio (ligera y nítida).
+- **`.png`** de 1200×630: la que usan Google y las redes sociales al compartir.
+
+Para un artículo nuevo:
+1. Guarda la imagen en `contenido/imagenes/` con el **mismo nombre que el artículo**, sin el número: para `13-mi-nueva-guia.html` sería `mi-nueva-guia.jpg`. Usa preferiblemente 1200×630 px y menos de 200 KB. Si tiene otro nombre, indícalo en la cabecera con `imagen: archivo.jpg`.
+2. Añade una descripción para Google y para personas con discapacidad visual: `imagen_alt: Descripción de lo que se ve en la imagen`.
+3. Ejecuta `python3 build.py`.
+
+**Usa solo imágenes propias o con licencia libre.** Sirven tus propias fotos o capturas de pantalla, o bancos gratuitos como Unsplash, Pexels o Pixabay. Copiar imágenes de Google Imágenes puede infringir derechos de autor y es motivo de rechazo en AdSense.
 
 Ideas de próximos artículos: cómo detectar apps espía en el celular, cómo configurar el control parental, cómo elegir un plan de internet, cómo pasar los datos a un celular nuevo, cómo escanear documentos con el celular, cómo usar la nube gratis, cómo cuidar la privacidad en redes sociales, cómo saber si te hackearon una cuenta...
 

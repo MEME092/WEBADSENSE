@@ -16,6 +16,7 @@ RAIZ = Path(__file__).resolve().parent
 CFG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
 SALIDA = RAIZ / "docs"
 DOMINIO = CFG["dominio"].rstrip("/")
+IMAGENES = RAIZ / "contenido" / "imagenes"
 PUB = CFG.get("adsense_publisher_id", "").strip().replace("ca-pub-", "").replace("pub-", "")
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -60,7 +61,34 @@ def leer_contenido(ruta):
         meta[k.strip()] = reemplazar_vars(v.strip())
     meta["slug"] = re.sub(r"^\d+-", "", ruta.stem)
     meta["cuerpo"] = reemplazar_vars(cuerpo.strip())
+    buscar_imagen(meta)
     return meta
+
+
+def buscar_imagen(meta):
+    """Imagen de portada: la indicada en 'imagen:' o contenido/imagenes/<slug>.(svg|webp|jpg|png).
+    'imagen_social' es la versión JPG/PNG que usan Google y las redes sociales."""
+    nombre = meta.get("imagen", "")
+    if not nombre:
+        for ext in ("svg", "webp", "jpg", "jpeg", "png"):
+            if (IMAGENES / f"{meta['slug']}.{ext}").exists():
+                nombre = f"{meta['slug']}.{ext}"
+                break
+    social = ""
+    if nombre:
+        if not (IMAGENES / nombre).exists():
+            sys.exit(f"No existe la imagen contenido/imagenes/{nombre} ({meta['slug']})")
+        base, ext = Path(nombre).stem, Path(nombre).suffix.lower()
+        if ext in (".jpg", ".jpeg", ".png", ".webp"):
+            social = nombre
+        else:
+            for ext2 in ("png", "jpg", "jpeg", "webp"):
+                if (IMAGENES / f"{base}.{ext2}").exists():
+                    social = f"{base}.{ext2}"
+                    break
+    meta["imagen"] = nombre
+    meta["imagen_social"] = social
+    meta.setdefault("imagen_alt", "Ilustración: " + meta.get("titulo", ""))
 
 
 def slugify(texto):
@@ -95,7 +123,7 @@ LOGO = ('<svg class="marca" viewBox="0 0 32 32" aria-hidden="true"><rect width="
         '<circle cx="23" cy="22" r="2.4" fill="#ff8a65"/></svg>')
 
 
-def cabeza(titulo, descripcion, ruta, pre, tipo="website", extra=""):
+def cabeza(titulo, descripcion, ruta, pre, tipo="website", extra="", imagen=""):
     canon = f"{DOMINIO}/{ruta}".replace("/index.html", "/")
     titulo_completo = titulo if titulo == CFG["nombre"] else f"{titulo} | {CFG['nombre']}"
     adsense = ""
@@ -116,7 +144,7 @@ def cabeza(titulo, descripcion, ruta, pre, tipo="website", extra=""):
 <meta property="og:description" content="{e(descripcion)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:locale" content="es_LA">
-<meta name="theme-color" content="#0d7680">
+{f'<meta property="og:image" content="{DOMINIO}/img/{imagen}">{chr(10)}<meta name="twitter:card" content="summary_large_image">{chr(10)}' if imagen else ''}<meta name="theme-color" content="#0d7680">
 <link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -168,8 +196,12 @@ def pie(pre):
 
 def tarjeta(a, pre):
     cat = CATEGORIAS[a["categoria"]][0]
+    mini = ""
+    if a.get("imagen"):
+        mini = (f'<a class="mini" href="{pre}articulos/{a["slug"]}.html" tabindex="-1" aria-hidden="true">'
+                f'<img src="{pre}img/{a["imagen"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>\n  ')
     return f"""<article class="tarjeta">
-  <a class="cat" href="{pre}categoria/{a['categoria']}.html">{cat}</a>
+  {mini}<a class="cat" href="{pre}categoria/{a['categoria']}.html">{cat}</a>
   <h3><a href="{pre}articulos/{a['slug']}.html">{e(a['titulo'])}</a></h3>
   <p>{e(a['descripcion'])}</p>
   <p class="datos"><time datetime="{a['fecha']}">{fecha_larga(a['fecha'])}</time> · {a['lectura']} min de lectura</p>
@@ -272,6 +304,7 @@ def pagina_articulo(a, articulos):
         "author": {"@type": "Person", "name": CFG["autor"], "url": f"{DOMINIO}/sobre-nosotros.html"},
         "publisher": {"@type": "Organization", "name": CFG["nombre"]},
         "mainEntityOfPage": url, "inLanguage": "es",
+        **({"image": f"{DOMINIO}/img/{a['imagen_social'] or a['imagen']}"} if a.get("imagen") else {}),
     }, {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [
@@ -289,6 +322,7 @@ def pagina_articulo(a, articulos):
   <h1>{e(a['titulo'])}</h1>
   <p class="entradilla">{e(a['descripcion'])}</p>
   <p class="datos">Por <a href="../sobre-nosotros.html">{e(CFG['autor'])}</a> · Publicado el <time datetime="{a['fecha']}">{fecha_larga(a['fecha'])}</time>{actualizado} · {a['lectura']} min de lectura</p>
+  {f'<figure class="portada-art"><img src="../img/{a["imagen"]}" alt="{e(a["imagen_alt"])}" width="1200" height="630" fetchpriority="high"></figure>' if a.get("imagen") else ""}
   <details class="indice" open><summary>En esta guía</summary><ol>{toc}</ol></details>
   <div class="texto">
 {cuerpo}
@@ -308,7 +342,8 @@ def pagina_articulo(a, articulos):
     escribir(f"articulos/{a['slug']}.html",
              cabeza(a["titulo"], a["descripcion"], f"articulos/{a['slug']}.html", pre, "article",
                     f'<meta property="article:published_time" content="{a["fecha"]}">\n'
-                    f'<script type="application/ld+json">{jsonld}</script>\n')
+                    f'<script type="application/ld+json">{jsonld}</script>\n',
+                    a.get("imagen_social", ""))
              + html_art + pie(pre))
 
 
@@ -405,6 +440,8 @@ def main():
     SALIDA.mkdir()
     for f in (RAIZ / "recursos").iterdir():
         shutil.copy(f, SALIDA / f.name)
+    if IMAGENES.exists():
+        shutil.copytree(IMAGENES, SALIDA / "img")
 
     articulos = [leer_contenido(p) for p in sorted((RAIZ / "contenido/articulos").glob("*.html"))]
     articulos.sort(key=lambda a: a["fecha"], reverse=True)

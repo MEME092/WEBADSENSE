@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="980" cy="300" r="230" fill="#ffd2c4"/>
+<g font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" fill="#fff6f2" font-size="28">
+<path d="M180 120h180l30 36h340v300H180z" fill="#990f3d" stroke="#1a1817" stroke-width="6" stroke-linejoin="round"/>
+<text x="210" y="148">03</text>
+<path d="M240 190h180l30 36h340v300H240z" fill="#0d7680" stroke="#1a1817" stroke-width="6" stroke-linejoin="round"/>
+<text x="270" y="218">02</text>
+<path d="M300 260h180l30 36h340v290H300z" fill="#ff8a65" stroke="#1a1817" stroke-width="6" stroke-linejoin="round"/>
+<text x="330" y="288" fill="#1a1817">01</text>
+</g>
+<rect x="350" y="350" width="340" height="66" rx="12" fill="#fff6f2" stroke="#1a1817" stroke-width="5"/>
+<text x="374" y="395" font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="32" fill="#1a1817">01 Personal</text>
+<rect x="350" y="440" width="240" height="18" rx="9" fill="#fff6f2" opacity=".8"/>
+<rect x="350" y="474" width="180" height="18" rx="9" fill="#fff6f2" opacity=".8"/>
+<circle cx="980" cy="290" r="112" fill="#fff6f2" stroke="#1a1817" stroke-width="26"/>
+<path d="M942 236h54l24 24v84h-78z" fill="#ffe3dc" stroke="#1a1817" stroke-width="6" stroke-linejoin="round"/>
+<path d="M958 286h44M958 310h44" stroke="#0d7680" stroke-width="8" stroke-linecap="round"/>
+<path d="M1062 372l90 90" stroke="#1a1817" stroke-width="36" stroke-linecap="round"/>
+</svg>

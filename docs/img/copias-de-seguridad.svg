@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#ffe3dc"/>
+<circle cx="1110" cy="560" r="150" fill="#ffd2c4"/>
+<circle cx="80" cy="60" r="120" fill="#ffd2c4"/>
+<text x="600" y="140" text-anchor="middle" font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="800" font-size="96" fill="#1a1817">3 · 2 · 1</text>
+<rect x="100" y="230" width="280" height="180" rx="14" fill="#1a1817"/>
+<rect x="114" y="244" width="252" height="152" rx="6" fill="#0d7680"/>
+<path d="M140 380l56-66 42 44 34-32 76 54z" fill="#7fc3c8"/>
+<circle cx="316" cy="284" r="16" fill="#ffe3dc"/>
+<path d="M70 410h340l-20 28H90z" fill="#3a3330"/>
+<rect x="530" y="230" width="150" height="200" rx="22" fill="#990f3d"/>
+<circle cx="605" cy="314" r="46" fill="#ffe3dc"/>
+<circle cx="605" cy="314" r="13" fill="#990f3d"/>
+<rect x="560" y="392" width="90" height="12" rx="6" fill="#ffe3dc"/>
+<path d="M880 420h210a70 70 0 0 0 0-140 100 100 0 0 0-190-24 72 72 0 0 0-20 164z" fill="#fff6f2" stroke="#1a1817" stroke-width="10" stroke-linejoin="round"/>
+<path d="M985 390v-80M955 336l30-30 30 30" fill="none" stroke="#0d7680" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#1a1817" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M425 330h80M485 310l22 20-22 20"/>
+<path d="M710 330h100M790 310l22 20-22 20"/>
+</g>
+<g font-family="Libre Franklin, Arial, Helvetica, sans-serif" font-weight="700" font-size="34" fill="#1a1817" text-anchor="middle">
+<text x="240" y="500">Original</text><text x="605" y="500">Disco externo</text><text x="985" y="500">Nube</text>
+</g>
+</svg>
